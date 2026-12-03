@@ -85,8 +85,6 @@ Implementation of industry-standard pathfinding algorithms from scratch.
 ## 📫 Let's Connect!
 
 - **Email:** kevinpalaciosarce@gmail.com
-- **Phone:** +57 311 467 5099
-- **LinkedIn:** [Your LinkedIn URL]
 - **Location:** Bogotá, Colombia 🇨🇴
 
 ---
